@@ -1,0 +1,11 @@
+Tip	Description	Example Use Case
+1. Be Specific	Clearly state what you want the AI to do. Avoid vague prompts.	Use Case: You need a list of historical landmarks in Paris. Prompt: "List ten historical landmarks in Paris."
+2. Use Context	Provide context to guide the AI.	Use Case: You want an expert opinion on climate change. Prompt: "As a climate scientist, explain the main causes of climate change."
+3. Break Down Complex Tasks	Split complex requests into smaller, manageable parts.	Use Case: You're writing a report on renewable energy. Prompt 1: "List the types of renewable energy sources." Prompt 2: "Explain how solar panels generate electricity."
+4. Experiment with Different Phrasings	If the AI doesn't give the desired response, rephrase the prompt.	Use Case: You need tips for starting a blog. Prompt 1: "What are some tips for starting a blog?" Prompt 2: "How can a beginner start a successful blog?"
+5. Use Examples	Give examples to clarify what you're asking.	Use Case: You need a catchy title for a marketing article. Prompt: "Generate a title for a marketing article, like 'Top 5 Digital Marketing Strategies for 2024'."
+6. Specify the Format	Indicate the format you want the response in.	Use Case: You want a list of tasks for a project. Prompt: "Provide a bullet-point list of tasks to complete a website redesign project."
+7. Set Constraints	Limit the scope of the response to keep it relevant.	Use Case: You need a brief summary of a book. Prompt: "Summarize the plot of 'To Kill a Mockingbird' in 50 words."
+8. Encourage Creativity	Give the AI freedom to be creative when appropriate.	Use Case: You want a creative story for a children's book. Prompt: "Write a short story about a magical forest where animals can talk."
+9. Ask for Step-by-Step Instructions	For detailed tasks, request a step-by-step guide.	Use Case: You need instructions for setting up a home network. Prompt: "Explain how to set up a home Wi-Fi network, step-by-step."
+10. Review and Iterate	Review the AI's output and refine your prompts based on the results.	Use Case: The AI's initial response is too technical. First Prompt: "Explain quantum computing." Refined Prompt: "Explain quantum computing in simple terms for a high school student."
